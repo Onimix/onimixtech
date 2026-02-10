@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Job - Onimix Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><i class="fas fa-briefcase"></i> Onimix Tech</h1>
+                    <p class="tagline">Your Gateway to Career Success</p>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="admin.html" class="btn-admin active">Post Job</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h2>Post a New Job</h2>
+            <p>Fill in the details below to post a job opportunity</p>
+        </div>
+    </section>
+
+    <!-- Admin Form Section -->
+    <section class="admin-section">
+        <div class="container">
+            <div class="admin-container">
+                <form id="jobPostForm" class="job-post-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="jobTitle">Job Title *</label>
+                            <input type="text" id="jobTitle" name="jobTitle" required placeholder="e.g. Senior Software Engineer">
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company Name *</label>
+                            <input type="text" id="company" name="company" required placeholder="e.g. Tech Solutions Ltd">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="category">Category *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select Category</option>
+                                <option value="IT">IT & Technology</option>
+                                <option value="Education">Education</option>
+                                <option value="Government">Government</option>
+                                <option value="Remote">Remote Work</option>
+                                <option value="Freelance">Freelance</option>
+                                <option value="Healthcare">Healthcare</option>
+                                <option value="Finance">Finance</option>
+                                <option value="Engineering">Engineering</option>
+                                <option value="Marketing">Marketing</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="jobType">Job Type *</label>
+                            <select id="jobType" name="jobType" required>
+                                <option value="">Select Job Type</option>
+                                <option value="Full-time">Full-time</option>
+                                <option value="Part-time">Part-time</option>
+                                <option value="Contract">Contract</option>
+                                <option value="Internship">Internship</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="location">Location *</label>
+                            <input type="text" id="location" name="location" required placeholder="e.g. Lagos, Nigeria">
+                        </div>
+                        <div class="form-group">
+                            <label for="salary">Salary Range</label>
+                            <input type="text" id="salary" name="salary" placeholder="e.g. ₦200,000 - ₦350,000">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Job Description *</label>
+                        <textarea id="description" name="description" rows="6" required placeholder="Provide a detailed description of the job role..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="requirements">Requirements *</label>
+                        <textarea id="requirements" name="requirements" rows="6" required placeholder="List the job requirements (one per line)&#10;- Bachelor's degree in Computer Science&#10;- 3+ years of experience&#10;- Strong communication skills"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="responsibilities">Responsibilities *</label>
+                        <textarea id="responsibilities" name="responsibilities" rows="6" required placeholder="List the job responsibilities (one per line)&#10;- Develop and maintain software applications&#10;- Collaborate with team members&#10;- Write clean, maintainable code"></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="applicationEmail">Application Email *</label>
+                            <input type="email" id="applicationEmail" name="applicationEmail" required placeholder="careers@company.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="deadline">Application Deadline</label>
+                            <input type="date" id="deadline" name="deadline">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="featured" name="featured">
+                            Mark as Featured Job
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Post Job
+                        </button>
+                        <button type="reset" class="btn-secondary">
+                            <i class="fas fa-redo"></i> Reset Form
+                        </button>
+                    </div>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Job Posted Successfully!</h3>
+                    <p>Your job listing has been added to Onimix Tech.</p>
+                    <a href="jobs.html" class="btn-primary">View All Jobs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-briefcase"></i> Onimix Tech</h3>
+                    <p>Nigeria's leading job portal connecting talented professionals with top employers across the nation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Job Categories</h4>
+                    <ul>
+                        <li><a href="#" onclick="filterByCategory('IT')">IT & Technology</a></li>
+                        <li><a href="#" onclick="filterByCategory('Education')">Education</a></li>
+                        <li><a href="#" onclick="filterByCategory('Government')">Government</a></li>
+                        <li><a href="#" onclick="filterByCategory('Remote')">Remote Work</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</li>
+                        <li><i class="fas fa-phone"></i> +234 800 000 0000</li>
+                        <li><i class="fas fa-envelope"></i> info@onimixtech.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Onimix Tech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

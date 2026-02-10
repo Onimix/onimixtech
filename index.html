@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onimix Tech - Nigeria's Premier Job Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><i class="fas fa-briefcase"></i> Onimix Tech</h1>
+                    <p class="tagline">Your Gateway to Career Success</p>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="admin.html" class="btn-admin">Post Job</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Find Your Dream Job in Nigeria</h2>
+                <p>Discover thousands of job opportunities with Onimix Tech</p>
+                <div class="search-box">
+                    <input type="text" id="searchKeyword" placeholder="Job title, keywords, or company">
+                    <input type="text" id="searchLocation" placeholder="Location">
+                    <button class="btn-search" onclick="searchJobs()">
+                        <i class="fas fa-search"></i> Search Jobs
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" onclick="filterByCategory('IT')">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>IT & Technology</h3>
+                    <p class="job-count">250+ Jobs</p>
+                </div>
+                <div class="category-card" onclick="filterByCategory('Education')">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <p class="job-count">180+ Jobs</p>
+                </div>
+                <div class="category-card" onclick="filterByCategory('Government')">
+                    <i class="fas fa-landmark"></i>
+                    <h3>Government</h3>
+                    <p class="job-count">120+ Jobs</p>
+                </div>
+                <div class="category-card" onclick="filterByCategory('Remote')">
+                    <i class="fas fa-home"></i>
+                    <h3>Remote Work</h3>
+                    <p class="job-count">300+ Jobs</p>
+                </div>
+                <div class="category-card" onclick="filterByCategory('Freelance')">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Freelance</h3>
+                    <p class="job-count">150+ Jobs</p>
+                </div>
+                <div class="category-card" onclick="filterByCategory('Healthcare')">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Healthcare</h3>
+                    <p class="job-count">90+ Jobs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs -->
+    <section class="featured-jobs">
+        <div class="container">
+            <h2 class="section-title">Featured Jobs</h2>
+            <div class="jobs-grid" id="featuredJobs">
+                <!-- Featured jobs will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Jobs -->
+    <section class="latest-jobs">
+        <div class="container">
+            <h2 class="section-title">Latest Job Listings</h2>
+            <div class="jobs-list" id="latestJobs">
+                <!-- Latest jobs will be loaded here by JavaScript -->
+            </div>
+            <div class="view-more">
+                <a href="jobs.html" class="btn-primary">View All Jobs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>5,000+</h3>
+                    <p>Active Jobs</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-building"></i>
+                    <h3>1,200+</h3>
+                    <p>Companies</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>50,000+</h3>
+                    <p>Job Seekers</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>10,000+</h3>
+                    <p>Jobs Filled</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-briefcase"></i> Onimix Tech</h3>
+                    <p>Nigeria's leading job portal connecting talented professionals with top employers across the nation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Job Categories</h4>
+                    <ul>
+                        <li><a href="#" onclick="filterByCategory('IT')">IT & Technology</a></li>
+                        <li><a href="#" onclick="filterByCategory('Education')">Education</a></li>
+                        <li><a href="#" onclick="filterByCategory('Government')">Government</a></li>
+                        <li><a href="#" onclick="filterByCategory('Remote')">Remote Work</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</li>
+                        <li><i class="fas fa-phone"></i> +234 800 000 0000</li>
+                        <li><i class="fas fa-envelope"></i> info@onimixtech.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Onimix Tech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
